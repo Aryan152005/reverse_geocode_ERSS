@@ -10,6 +10,7 @@
 !.yarn/releases
 !.yarn/versions
 /server/node_modules
+
 # testing
 /coverage
 
@@ -40,4 +41,10 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-geocode_venv
+# python
+venv
+/__pycache__/
+
+# NeMo and model files
+/NeMo/
+/**/*.nemo
