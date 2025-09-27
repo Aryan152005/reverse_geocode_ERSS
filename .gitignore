@@ -123,10 +123,14 @@ temp/
 server/uploads/*
 !server/uploads/.gitkeep
 
-# Google Cloud credentials
-*.json
+# Google Cloud credentials and API keys
+*credentials*.json
+*service-account*.json
+*key*.json
+*compelling-muse*.json
 !package.json
 !package-lock.json
+!jsconfig.json
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
